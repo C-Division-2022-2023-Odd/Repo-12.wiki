@@ -1,2 +1,3 @@
 
-[newone.pptx](https://github.com/C-Division-2022-2023-Odd/Repo-12/files/10286038/newone.pptx)
+![image](https://user-images.githubusercontent.com/119499808/209115974-47f914db-3310-400f-bbf5-494fbbcd6bc2.png)
+
