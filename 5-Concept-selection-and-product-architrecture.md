@@ -1,4 +1,4 @@
-5.2 Pugh Chart
+5.1 Pugh Chart
 
 |Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4|
 |-- | -- | -- | -- | -- | --|
@@ -10,4 +10,13 @@ Use of standard parts | 5 |P| N | Datum | N|
 Score (+) |   | |  |  | |
 Score (-) |   |  |  |  | |
 Total |   |  |  |  | |
+
+5.2  Jastification
+
+5.3 Function tree clustring
+
+5.4 Sub Functions 
+
+
+
 
