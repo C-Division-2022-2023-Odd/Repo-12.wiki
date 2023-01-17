@@ -11,9 +11,9 @@ Score (+) |   | |  |  | |
 Score (-) |   |  |  |  | |
 Total |   |  |  |  | |
 
-5.2  Jastification
+5.2  Justification
 
-5.3 Function tree clustring
+5.3 Function tree clustering
 
 5.4 Sub Functions 
 
